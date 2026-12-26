@@ -30,7 +30,6 @@ udp://tracker.openface.co:6969/announce
 http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.23794.top:6969/announce
 udp://tracker.nyaa.vc:6969/announce
-http://bt1.archive.org:6969/announce
 udp://tracker.okade.pro:1337/announce
 udp://announce.augrains.com:6969/announce
 udp://stairs.lat:6969/announce
@@ -41,6 +40,7 @@ udp://tracker.dler.com:6969/announce
 http://tracker.mywaifu.best:6969/announce
 udp://seedpeer.net:6969/announce
 udp://tracker.ixuexi.click:6969/announce
+http://bt1.archive.org:6969/announce
 udp://open.ftorrent.com:443/announce
 udp://tracker.cn.nyaa.net:6969/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
@@ -59,8 +59,8 @@ http://tracker.internetwarriors.net:1337/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://t.overflow.biz:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
-udp://tracker.gmi.gd:6969/announce
 http://tracker.beeimg.com:6969/announce
+udp://tracker.gmi.gd:6969/announce
 http://echostar.ddnsfree.com:8080/announce
 https://tracker.jdx3.org:443/announce
 http://taciturn-shadow.spb.ru:6969/announce
