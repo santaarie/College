@@ -3,6 +3,7 @@ udp://open.stealth.si:80/announce
 udp://retracker.hotplug.ru:2710/announce
 udp://tracker.torrent.eu.org:451/announce
 http://tracker.mywaifu.best:6969/announce
+udp://open.demonii.com:1337/announce
 udp://tracker.tryhackx.org:6969/announce
 udp://tracker.qu.ax:6969/announce
 udp://martin-gebhardt.eu:25/announce
@@ -44,7 +45,6 @@ udp://tracker.cn.nyaa.net:6969/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 udp://su-data.com:6969/announce
 http://tracker.ipv6tracker.ru:80/announce
-udp://open.demonii.com:1337/announce
 udp://ns575949.ip-51-222-82.net:6969/announce
 http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
